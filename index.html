@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>وظيفتك - الرئيسية</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      direction: rtl;
+    }
+    /* الشريط العلوي */
+    header {
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header a.logo {
+      font-size: 26px;
+      font-weight: bold;
+      color: #4CAF50;
+      text-decoration: none;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #4CAF50;
+    }
+
+    /* البانر */
+    .banner {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://picsum.photos/1200/400?job') no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .banner h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .banner p {
+      font-size: 18px;
+    }
+
+    /* البحث */
+    .search-box {
+      background: white;
+      padding: 20px;
+      max-width: 800px;
+      margin: -40px auto 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .search-box input {
+      flex: 1;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    .search-box button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .search-box button:hover {
+      background: #43a047;
+    }
+
+    /* الوظائف */
+    .jobs {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #4CAF50;
+    }
+    .card p {
+      margin: 5px 0;
+    }
+    .card button {
+      margin-top: 10px;
+      background: #333;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .card button:hover {
+      background: #4CAF50;
+    }
+
+    /* الفوتر */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* موبايل */
+    @media (max-width: 600px) {
+      .banner h2 { font-size: 28px; }
+      nav a { margin: 0 8px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <!-- اللوجو -->
+  <a href="index.html" class="logo">وظيفتك</a>
+
+  <!-- القائمه -->
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="jobs.html">🚀 أعلن عن وظيفتك بسهولة وسرعة</a>
+    <a href="settings.html">اللأعدادات</a>
+    <a href="logout.html">تسجيل خروج</a>
+  </nav>
+</header>
+
+  <div class="banner">
+    <h2>ابحث عن مستقبلك الوظيفي</h2>
+    <p>آلاف الوظائف المحدثة يوميًا في مختلف المجالات</p>
+  </div>
+
+  <div class="search-box">
+    <input type="text" placeholder="المسمى الوظيفي (مثال: مطور ويب)">
+    <input type="text" placeholder="الموقع (مثال: القاهرة)">
+    <button>🔍 بحث</button>
+  </div>
+
+  <section class="jobs">
+    <div class="card">
+      <h3>مطور ويب</h3>
+      <p>شركة XYZ - القاهرة</p>
+      <p>خبرة: سنتين على الأقل</p>
+      <button>قدّم الآن</button>
+    </div>
+    <div class="card">
+      <h3>مصمم جرافيك</h3>
+      <p>شركة ABC - الإسكندرية</p>
+      <p>خبرة: سنة واحدة</p>
+      <button>قدّم الآن</button>
+    </div>
+    <div class="card">
+      <h3>محاسب</h3>
+      <p>شركة DEF - الجيزة</p>
+      <p>خبرة: 3 سنوات</p>
+      <button>قدّم الآن</button>
+    </div>
+    <div class="card">
+      <h3>مدير مبيعات</h3>
+      <p>شركة GHI - أسيوط</p>
+      <p>خبرة: 5 سنوات</p>
+      <button>قدّم الآن</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 موقع وظيفتك - جميع الحقوق محفوظة</p>
+    <p>برمجة سالم لؤي</p>
+  </footer>
+
+</body>
+</html>
